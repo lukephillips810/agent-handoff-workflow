@@ -1,0 +1,35 @@
+{
+  "lanes": [
+    {
+      "id": "contract",
+      "owns": [
+        "contracts"
+      ],
+      "status": "accepted",
+      "depends_on": [],
+      "evidence": [
+        "synthetic-contract-review.md"
+      ]
+    },
+    {
+      "id": "api",
+      "owns": [
+        "src/api"
+      ],
+      "status": "building",
+      "depends_on": [
+        "contract"
+      ]
+    },
+    {
+      "id": "ui",
+      "owns": [
+        "src/ui"
+      ],
+      "status": "planned",
+      "depends_on": [
+        "api"
+      ]
+    }
+  ]
+}
